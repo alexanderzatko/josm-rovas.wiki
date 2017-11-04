@@ -24,6 +24,6 @@ d. description - default (English) value will be provided.
 
 _Steps to undertake when saving changeset:_
 version 1: check the "create work report in Rovas" checkbox
-![](/var/www/html/saveDialog_v1.png)
+![](http://37.205.11.79/var/www/html/saveDialog_v1.png)
 version 2: click the Rovas tab and check the "create work report in Rovas" checkbox
 ![](/var/www/html/saveDialog_v2.png)
