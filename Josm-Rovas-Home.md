@@ -22,6 +22,8 @@ b. the project in which the report should be created - default value will be pro
 c. ID of the Rovas (NACE) category for the work report - default value will be provided
 d. description - default (English) value will be provided.
 
-Steps to undertake when saving changeset:
+_Steps to undertake when saving changeset:_
 version 1: check the "create work report in Rovas" checkbox
+![](/var/www/html/saveDialog_v1.png)
 version 2: click the Rovas tab and check the "create work report in Rovas" checkbox
+![](/var/www/html/saveDialog_v2.png)
